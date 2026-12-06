@@ -41,7 +41,7 @@ func main() {
 	if err != nil {
 		logger.Fatal("Failed to init master DB connection:", zap.Error(err))
 	}
-	logger.Info("Succes master DB conection")
+	logger.Info("Success master DB connection")
 	defer dbpoolmaster.Close()
 	slavecfg, err := config.LoadConfigSlave()
 	if err != nil {
@@ -51,7 +51,7 @@ func main() {
 	if err != nil {
 		logger.Fatal("Failed to init slave DB connection:", zap.Error(err))
 	}
-	logger.Info("Succes slave DB conection")
+	logger.Info("Success slave DB connection")
 	defer dbpoolslave.Close()
 
 	a := app.NewApp(ctx, dbpoolmaster, dbpoolslave, logger)
