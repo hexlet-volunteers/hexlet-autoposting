@@ -2,7 +2,6 @@ package kafka
 
 import (
 	"context"
-	"errors"
 	"time"
 
 	"github.com/segmentio/kafka-go"
@@ -51,7 +50,7 @@ func (c *Consumer) Run(ctx context.Context) {
 	for {
 		msg, err := c.reader.ReadMessage(ctx)
 		if err != nil {
-			if errors.Is(err, context.Canceled) || errors.Is(err, context.DeadlineExceeded) {
+			if ctx.Err() != nil {
 				c.logger.Info("Kafka consumer stopped")
 				return
 			}
