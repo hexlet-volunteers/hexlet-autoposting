@@ -16,7 +16,7 @@ import (
 
 // @title           Autoposting API
 // @version         1.0
-// @description     This is a project of autoposting in Telegramm and VK.
+// @description     This is a project of autoposting in Telegram and VK.
 
 // @host      localhost:8080
 // @BasePath  /

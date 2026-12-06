@@ -853,7 +853,7 @@ var SwaggerInfo = &swag.Spec{
 	BasePath:         "/",
 	Schemes:          []string{},
 	Title:            "Autoposting API",
-	Description:      "This is a project of autoposting in Telegramm and VK.",
+	Description:      "This is a project of autoposting in Telegram and VK.",
 	InfoInstanceName: "swagger",
 	SwaggerTemplate:  docTemplate,
 	LeftDelim:        "{{",
